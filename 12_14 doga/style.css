@@ -1,0 +1,98 @@
+body{
+   
+    background-color: #629d66;
+    background-image: url(bg.png);
+    background-repeat: no-repeat;
+    background-size: 1100px 900px;
+    background-position-x: center;
+    font-family: Trebuchet MS, Arial;
+    width: 900px;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+main{
+    background-color: white;
+    display: grid;
+    grid-template-columns: 200px 700px;
+    grid-template-areas: 
+    "h h"
+    "n a"
+    "f f";
+}
+header{
+    color: white;
+    background-image: url(logo1.jpg);
+    font-size: 40px;
+    padding-left: 400px;
+    height: auto;
+    grid-area: h;
+    
+}
+nav{
+    grid-area: n;
+
+    
+}
+div{
+    background-image: url(img02.gif);
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    background-color: #96a96f;
+    text-decoration: none;
+    list-style: none;
+    
+    
+}
+aside{
+    grid-area: a;
+    font-size: 12px;
+    margin: 5px;
+}
+li{
+    list-style: none;
+    text-decoration: none;
+    color: #203926;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+ul{
+    list-style: none;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+    color: #203926;
+    
+}
+h3{
+    background-color: #203926;
+    color: white;
+}
+img{
+    float: left;
+    margin: 5px;
+    margin-right: 20px;
+}
+footer{
+    grid-area: f;
+    background-color: #203926;
+    color: white;
+    font-size: 12px;
+    height: 20px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+@media (max-width: 600px){
+    main{
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "h"
+            "n"
+            "a"
+            "f";
+    }
+}
